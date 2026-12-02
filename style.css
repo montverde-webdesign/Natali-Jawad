@@ -3,7 +3,7 @@
    Every page in this section uses this one file.
 
    Pages in this main folder link to it with:
-       <link rel="stylesheet" href="style.css">
+       <link rel="stylesheet" href="style.css">D
    Pages inside warm-ups, classwork, and projects use ../ to go up a folder:
        <link rel="stylesheet" href="../style.css">
 
@@ -161,4 +161,27 @@ main {
 footer {
   text-align: center;
   padding: 24px;
+}
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 8px;
+}
+@media (max-width: 600px) {
+  .cards {
+    flex-direction: column;
+  }
+
+  .work-links {
+    flex-direction: column;
+  }
+
+  .hero {
+    padding: 32px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
 }
