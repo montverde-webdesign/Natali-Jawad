@@ -185,3 +185,9 @@ footer {
     font-size: 36px;
   }
 }
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 8px;
+}
